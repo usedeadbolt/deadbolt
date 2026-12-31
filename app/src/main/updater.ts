@@ -6,7 +6,7 @@ import { app } from "electron";
 import electronUpdater, { type UpdateInfo } from "electron-updater";
 import type { UpdateState } from "../shared/ipc";
 
-// Updates from GitHub Releases (TEAM-DEADBOLT/deadbolt-releases). The installer isn't code-signed yet, so on top of
+// Updates from GitHub Releases (usedeadbolt/deadbolt-releases). The installer isn't code-signed yet, so on top of
 // electron-updater's own hash check, every release carries Deadbolt's own Ed25519 signature over
 // "version|file|sha512" (added to latest.yml by scripts/sign-release.mjs with the private key in release-key/).
 // An update without a valid signature is never installed, even if someone took over the GitHub account.

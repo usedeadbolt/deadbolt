@@ -5,7 +5,7 @@
 Plug in your USB and type your password to sign. Pull it out and signing locks within half a second. Swaps, perps on
 Hyperliquid, connected apps and 14 networks, in one free app.
 
-[Download](https://usedeadbolt.org/download) · [Website](https://usedeadbolt.org) · [Security](SECURITY.md) · [Releases](https://github.com/TEAM-DEADBOLT/deadbolt-releases/releases)
+[Download](https://usedeadbolt.org/download) · [Website](https://usedeadbolt.org) · [Security](SECURITY.md) · [Releases](https://github.com/usedeadbolt/deadbolt-releases/releases)
 
 This is the full source of the desktop app: the vault, the USB lock, signing, the review checks and the update
 check. Read every line before you trust it with your coins.
